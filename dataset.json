@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Parse an AWS S3 bucket name from an S3 URI (s3://bucket-name/key/path) and extract just the bucket name",
+    "format": "regex"
+  },
+  {
+    "task": "Create a JSON CloudFormation template snippet that defines an AWS Lambda execution IAM role with basic permissions",
+    "format": "json"
+  },
+  {
+    "task": "Write a Python function that takes an AWS region name and returns the corresponding ARN partition (aws, aws-cn, aws-us-gov)",
+    "format": "python"
+  }
+]
